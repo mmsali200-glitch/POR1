@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+# Keep .env files for local dev but not secrets
+# Railway uses environment variables set in dashboard
